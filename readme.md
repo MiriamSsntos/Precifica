@@ -13,7 +13,7 @@ O **Precifica+** é uma plataforma B2B SaaS preditiva para gestão de estoque e 
 
 ---
 
-## 🚀 Demonstração Visual & Funcionalidades
+**## 🚀 Demonstração Visual & Funcionalidades
 
 O projeto foi construído focando em uma experiência imersiva e de alta conversão (Copywriting voltado para vendas SaaS), estruturado nas seguintes seções:
 
@@ -91,7 +91,7 @@ Precifica+/
 ├── dev.ps1             # Servidor local de preview
 ├── readme.md           # Este arquivo
 ```
-
+**
 ---
 
 ## 📝 Licença
